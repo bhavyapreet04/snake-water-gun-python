@@ -99,7 +99,7 @@ def game():
         if player_choice is None:
             continue
 
-        computer_choice = random.choice([1, 2, 3])
+        computer_choice = random.randint(1, 3)
         
         champion = winner(player_choice, computer_choice)
     
@@ -116,7 +116,7 @@ def game():
 
 def replay():
     while True:
-        ques = input("Play another round? (Yes/No): ").strip().lower()
+        ques = input("Play another game? (Yes/No): ").strip().lower()
 
         if ques in ("yes", "y"):
             game()
