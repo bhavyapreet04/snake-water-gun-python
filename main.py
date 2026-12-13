@@ -99,7 +99,7 @@ def game():
         if player_choice is None:
             continue
 
-        computer_choice = random.randrange(1, 4)
+        computer_choice = random.choice([1, 2, 3])
         
         champion = winner(player_choice, computer_choice)
     
